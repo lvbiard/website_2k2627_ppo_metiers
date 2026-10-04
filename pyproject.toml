@@ -1,0 +1,22 @@
+[project]
+name = "website_2k2627_ppo_metiers"
+version = "0.1.0"
+description = "Site PPO Métiers 2026-2027"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+
+dependencies = [
+    "streamlit>=1.50",
+    "pandas>=2.3",
+    "plotly>=6.0"
+]
+
+[tool.uv]
+package = true
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/website_2k2627_ppo_metiers"]

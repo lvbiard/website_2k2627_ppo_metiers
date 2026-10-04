@@ -1,0 +1,5 @@
+{
+  "name": "website_2k2627_ppo_metiers",
+  "image": "mcr.microsoft.com/devcontainers/python:3.12",
+  "postCreateCommand": "pip install uv && uv sync"
+}

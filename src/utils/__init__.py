@@ -1,0 +1,3 @@
+"""
+Fonctions utilitaires du projet.
+"""
