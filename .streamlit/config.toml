@@ -1,5 +1,6 @@
 [server]
 headless = true
+address= "0.0.0.0"
 
 [browser]
-gatherUsageStats
+gatherUsageStats=true
